@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kunafa Story Koramangala | Authentic Middle Eastern Desserts</title>
+<style>
+  :root { --gold: #D4A017; --gold-light: #F5C842; --cream: #FDF6E3; --dark-brown: #2C1810; --brown: #5C3317; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Georgia', serif; background: var(--cream); color: var(--dark-brown); }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 5%; background: var(--dark-brown); position: sticky; top: 0; z-index: 100; }
+  .logo { font-size: 1.4rem; font-weight: 700; color: var(--gold); letter-spacing: 1px; }
+  nav a { color: #d4b896; text-decoration: none; margin-left: 1.5rem; font-size: 0.9rem; }
+  nav a:hover { color: var(--gold); }
+  .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 4rem 5%;
+    background: linear-gradient(160deg, var(--dark-brown) 0%, #3d1f0a 60%, var(--dark-brown) 100%); color: #fff; }
+  .hero-badge { display: inline-block; border: 1px solid var(--gold); color: var(--gold); padding: 0.4rem 1.2rem; border-radius: 20px; font-size: 0.85rem; letter-spacing: 2px; margin-bottom: 1.5rem; }
+  h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+  h1 span { color: var(--gold); }
+  .hero p { font-size: 1.15rem; color: #d4b896; max-width: 550px; margin-bottom: 2rem; line-height: 1.7; }
+  .stars { color: var(--gold); font-size: 1.4rem; margin-bottom: 0.5rem; }
+  .rating-text { color: #d4b896; font-size: 0.9rem; margin-bottom: 2.5rem; }
+  .btn { display: inline-block; background: var(--gold); color: var(--dark-brown); padding: 1rem 2.5rem; border-radius: 50px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: transform 0.2s; font-family: 'Segoe UI', sans-serif; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(212,160,23,0.4); }
+  .btn-outline { background: transparent; border: 2px solid var(--gold); color: var(--gold); margin-left: 1rem; }
+  section { padding: 5rem 5%; }
+  .section-title { font-size: 2rem; font-weight: 700; text-align: center; margin-bottom: 0.5rem; color: var(--dark-brown); }
+  .section-subtitle { color: #8a6a4a; text-align: center; margin-bottom: 3rem; font-size: 1rem; }
+  .gold { color: var(--gold); }
+  .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+  .menu-card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(44,24,16,0.08); transition: transform 0.3s; }
+  .menu-card:hover { transform: translateY(-4px); }
+  .menu-thumb { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 5rem; }
+  .menu-body { padding: 1.5rem; }
+  .menu-body h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+  .menu-body p { color: #8a6a4a; font-size: 0.9rem; line-height: 1.6; }
+  .story-section { background: var(--dark-brown); color: #fff; }
+  .story-section .section-title { color: #fff; }
+  .story-section .section-subtitle { color: #d4b896; }
+  .story-content { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; max-width: 1000px; margin: 0 auto; }
+  .story-text p { color: #d4b896; line-height: 1.8; margin-bottom: 1rem; }
+  .story-numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .story-stat { text-align: center; background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.5rem; border: 1px solid rgba(212,160,23,0.2); }
+  .story-stat .num { font-size: 2rem; font-weight: 700; color: var(--gold); }
+  .story-stat .label { color: #d4b896; font-size: 0.85rem; margin-top: 0.3rem; }
+  .visit-section { text-align: center; background: #fff7e6; }
+  .visit-section .section-title { color: var(--dark-brown); }
+  .visit-details { display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; margin: 2.5rem 0; }
+  .visit-item { text-align: center; }
+  .visit-item .icon { font-size: 2rem; margin-bottom: 0.5rem; }
+  .visit-item .label { color: #8a6a4a; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.3rem; font-family: 'Segoe UI', sans-serif; }
+  .visit-item .value { font-weight: 700; color: var(--dark-brown); }
+  footer { background: var(--dark-brown); text-align: center; padding: 1.5rem; color: #8a6a4a; font-size: 0.85rem; font-family: 'Segoe UI', sans-serif; }
+  @media (max-width: 768px) { .story-content { grid-template-columns: 1fr; gap: 2rem; } }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">🌙 Kunafa Story</div>
+  <div>
+    <a href="#kunafa">Our Kunafa</a>
+    <a href="#story">Our Story</a>
+    <a href="#visit">Visit Us</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-badge">✦ AUTHENTIC MIDDLE EASTERN DESSERTS ✦</div>
+  <h1>Every Bite Tells<br><span>A Story.</span></h1>
+  <p>The finest kunafa and Middle Eastern sweets in Bangalore, crafted with traditional recipes and pure love.</p>
+  <div class="stars">★★★★★</div>
+  <div class="rating-text">4.7 stars · 1,700+ Google Reviews</div>
+  <div>
+    <a href="#visit" class="btn">Visit Us Today</a>
+    <a href="#kunafa" class="btn btn-outline">See the Menu</a>
+  </div>
+</section>
+
+<section id="kunafa">
+  <div class="section-title">Our <span class="gold">Kunafa</span></div>
+  <div class="section-subtitle">Traditional recipes, premium ingredients, irresistible flavors</div>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <div class="menu-thumb" style="background: linear-gradient(135deg, #f5c842 0%, #d4a017 100%);">🧀</div>
+      <div class="menu-body">
+        <h3>Classic Kunafa bil-Jibn</h3>
+        <p>The original — crispy golden shredded pastry filled with warm, stretchy cheese, drenched in rose-scented syrup.</p>
+      </div>
+    </div>
+    <div class="menu-card">
+      <div class="menu-thumb" style="background: linear-gradient(135deg, #c0392b 0%, #96281b 100%);">🍓</div>
+      <div class="menu-body">
+        <h3>Strawberry Kunafa</h3>
+        <p>Fresh strawberry compote layered into our classic kunafa for a modern, fruity twist on a timeless dessert.</p>
+      </div>
+    </div>
+    <div class="menu-card">
+      <div class="menu-thumb" style="background: linear-gradient(135deg, #5d4037 0%, #3e2723 100%);">🍫</div>
+      <div class="menu-body">
+        <h3>Nutella Kunafa</h3>
+        <p>A decadent fusion of warm kunafa with creamy Nutella — perfectly crisp outside, gooey and rich inside.</p>
+      </div>
+    </div>
+    <div class="menu-card">
+      <div class="menu-thumb" style="background: linear-gradient(135deg, #8d6e63 0%, #6d4c41 100%);">🥜</div>
+      <div class="menu-body">
+        <h3>Pistachio Kunafa</h3>
+        <p>Premium pistachios crushed over golden kunafa with saffron-infused syrup. A royal treat from the Levant.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="story-section">
+  <div class="section-title">Our <span class="gold">Story</span></div>
+  <div class="section-subtitle">Bringing the flavors of the Levant to Koramangala</div>
+  <div class="story-content">
+    <div class="story-text">
+      <p>Kunafa Story was born from a simple belief: that the world's greatest dessert deserved a proper home in Bangalore. We source the finest ingredients — white cheese from specialty dairies, hand-pulled shredded pastry, pure rose water — to stay true to the authentic flavors of the Middle East.</p>
+      <p>Every piece of kunafa is prepared fresh to order, baked golden, and served warm. Because a story worth telling deserves to be told right.</p>
+    </div>
+    <div class="story-numbers">
+      <div class="story-stat"><div class="num">4.7★</div><div class="label">Google Rating</div></div>
+      <div class="story-stat"><div class="num">1700+</div><div class="label">Happy Customers</div></div>
+      <div class="story-stat"><div class="num">10+</div><div class="label">Unique Flavors</div></div>
+      <div class="story-stat"><div class="num">100%</div><div class="label">Made Fresh</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit-section">
+  <div class="section-title">Come <span class="gold">Visit Us</span></div>
+  <div class="section-subtitle">Find us in the heart of Koramangala, Bangalore</div>
+  <div class="visit-details">
+    <div class="visit-item">
+      <div class="icon">📍</div>
+      <div class="label">Location</div>
+      <div class="value">Koramangala, Bangalore</div>
+    </div>
+    <div class="visit-item">
+      <div class="icon">📞</div>
+      <div class="label">Phone</div>
+      <div class="value">+91 80893 50597</div>
+    </div>
+    <div class="visit-item">
+      <div class="icon">⏰</div>
+      <div class="label">Hours</div>
+      <div class="value">12 PM – 11 PM Daily</div>
+    </div>
+  </div>
+  <a href="tel:+918089350597" class="btn">📞 Order Now</a>
+</section>
+
+<footer>© 2026 Kunafa Story Koramangala · Authentic Middle Eastern Desserts</footer>
+</body>
+</html>
